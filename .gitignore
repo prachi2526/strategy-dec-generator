@@ -1,0 +1,14 @@
+venv/
+.env
+__pycache__/
+*.pyc
+node_modules/
+.DS_Store
+.idea/
+__pycache__/
+*.pyc
+.env
+venv/
+.streamlit/
+~
+.streamlit/

@@ -1,0 +1,7 @@
+langchain
+langchain-groq
+tavily-python
+python-pptx
+streamlit
+python-dotenv
+requests
